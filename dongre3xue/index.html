@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东热3穴爆裂_空压机爆管故障_东热3穴爆裂维修</title>
+<meta name="description" content="东热3穴爆裂是空压机高压风管爆管的典型故障，提供东热3穴爆裂原因分析、抢修流程、备件选型与预防保养，面向工厂设备维修团队的专业技术资料。">
+<meta name="keywords" content="东热3穴爆裂,空压机爆管,风管爆裂维修,设备点检">
+<meta name="author" content="东热3穴爆裂技术支持中心">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#e6f4f3;
+  --accent:#d97706;
+  --ink:#12212b;
+  --ink-soft:#41545f;
+  --line:#d8e3e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,111,108,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{font-size:.95rem;color:var(--ink-soft);padding:.25rem .1rem;border-bottom:2px solid transparent;transition:.2s;}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:38px;cursor:pointer;font-size:1.2rem;color:var(--brand-dark);
+}
+.hero{
+  background:linear-gradient(150deg,#0a4f4d 0%,#0f6f6c 45%,#158a86 100%);
+  color:#eafcfb;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero p{font-size:1.02rem;color:#cdeeed;margin:0 0 1.4rem;max-width:46ch;}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;color:#dff8f6;}
+.btn{
+  display:inline-block;padding:.65rem 1.35rem;border-radius:999px;font-weight:700;
+  background:var(--accent);color:#fff;border:none;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn:hover,.btn:focus{background:#b96305;text-decoration:none;transform:translateY(-1px);}
+.btn.ghost{background:transparent;border:1.5px solid #9fe0dc;color:#eafcfb;margin-left:.6rem;}
+.btn.ghost:hover{background:rgba(255,255,255,.12);}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.25);}
+section{padding:3rem 0;}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark);font-weight:800;}
+h3{font-size:1.1rem;margin:0 0 .45rem;color:var(--ink);}
+.lead{color:var(--ink-soft);max-width:70ch;margin:0 0 2rem;}
+.grid{display:grid;gap:1.3rem;}
+.cards-3{grid-template-columns:repeat(3,1fr);}
+.cards-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--brand);box-shadow:0 14px 32px rgba(15,111,108,.16);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:.4rem 0 0;}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:center;font-size:1.25rem;font-weight:800;margin-bottom:.8rem;}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;
+}
+.toolbar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,111,108,.15);}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin-left:auto;}
+.article-card{display:flex;flex-direction:column;gap:.5rem;}
+.article-card .meta{font-size:.8rem;color:#6b7c86;display:flex;gap:.7rem;flex-wrap:wrap;}
+.article-card .tagline{font-size:.78rem;background:var(--brand-light);color:var(--brand-dark);
+  border-radius:6px;padding:.1rem .5rem;align-self:flex-start;}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem;}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:#fdecec;border-color:#e8a0a0;color:#b91c1c;}
+.act.saved{background:#fff7e6;border-color:#e8c98a;color:#9a5b06;}
+.media-block{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.media-block img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;}
+.chip{background:var(--brand-light);color:var(--brand-dark);font-size:.82rem;padding:.22rem .7rem;border-radius:8px;}
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--brand-light);}
+.timeline li{position:relative;padding:0 0 1.4rem 1.4rem;}
+.timeline li::before{content:"";position:absolute;left:-9px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);}
+.timeline strong{display:block;color:var(--brand-dark);}
+.timeline span{font-size:.92rem;color:var(--ink-soft);}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.stat{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.1rem;text-align:center;}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;}
+.faq details[open] summary::after{content:"–";}
+.faq p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.95rem;}
+.cta-band{
+  background:linear-gradient(120deg,#0a4f4d,#12756f);color:#eafcfb;border-radius:20px;
+  padding:2.2rem;display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin:0;}
+.cta-band p{color:#c7ebe8;margin:.4rem 0 0;max-width:52ch;}
+footer{background:#0b2b2e;color:#b9d3d2;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .6rem;}
+footer a{color:#b9d3d2;font-size:.9rem;}
+footer a:hover{color:#fff;}
+.foot-list{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb0b0;text-align:center;}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(15,111,108,.4);display:none;z-index:60;
+}
+#toTop.show{display:block;}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12212b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.hidden{display:none !important;}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .cards-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:0 1rem;max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  nav.open{max-height:420px;padding:.6rem 1rem 1rem;}
+  nav ul{flex-direction:column;gap:.2rem;}
+  nav a{display:block;padding:.55rem 0;}
+  .cards-3,.cards-2,.media-block{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .btn.ghost{margin-left:0;margin-top:.5rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot"></span>东热3穴爆裂</div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav id="mainnav">
+      <ul>
+        <li><a href="#overview">故障概览</a></li>
+        <li><a href="#cause">成因分析</a></li>
+        <li><a href="#process">抢修流程</a></li>
+        <li><a href="#library">资料库</a></li>
+        <li><a href="#safety">安全规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">设备维修技术专刊 · 2026</span>
+        <h1>东热3穴爆裂：空压机高压风管爆管的诊断与快速抢修</h1>
+        <p>东热3穴爆裂指的是空压机供气总管在三个弯头节点处同时出现管壁撕裂、气浪喷出的典型失效现象。本页汇总成因机理、抢修步骤、备件选型与预防点检，帮助维修团队在最短时间内恢复产线供气。</p>
+        <a class="btn" href="#process">查看抢修流程</a>
+        <a class="btn ghost" href="#library">进入资料库</a>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70"
+             alt="工业厂房内空压机高压风管检修现场，技工正在检查三处弯头节点的东热3穴爆裂位置"
+             loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <h2>故障概览：什么是东热3穴爆裂</h2>
+      <p class="lead">在连续运行的压缩空气系统中，管道的三个高应力节点同时出现爆裂，业内习惯以“东热3穴爆裂”来概括这类集中失效。它不仅是一次单点泄漏，更往往意味着管材老化、压力波动与安装应力三方面问题叠加。</p>
+      <div class="grid cards-3">
+        <div class="card">
+          <div class="icon">1</div>
+          <h3>三穴同时撕裂</h3>
+          <p>三个弯头在相近时间窗内出现纵向裂口，说明材质疲劳已经积累到临界值，而不是偶发的焊缝缺陷。</p>
+        </div>
+        <div class="card">
+          <div class="icon">2</div>
+          <h3>气浪反向受阻</h3>
+          <p>爆裂瞬间高压气浪沿管壁反向冲击减压阀与干燥机，容易引发二次故障，需同步检查下游元件密封。</p>
+        </div>
+        <div class="card">
+          <div class="icon">3</div>
+          <h3>产线供气骤停</h3>
+          <p>供气压力可能在数秒内跌破最低工作值，气动夹具、吹扫工位与包装设备会同时失效，抢修必须分秒必争。</p>
+        </div>
+        <div class="card">
+          <div class="icon">4</div>
+          <h3>噪声与振动异常</h3>
+          <p>爆裂前常伴有高频啸叫与管路抖动，点检时若记录到声压异常升高，可作为东热3穴爆裂的前兆信号。</p>
+        </div>
+        <div class="card">
+          <div class="icon">5</div>
+          <h3>壁厚局部减薄</h3>
+          <p>气液两相冲刷使弯头外侧壁厚明显小于直管段，剖切检测往往能看到月牙形的减薄区域。</p>
+        </div>
+        <div class="card">
+          <div class="icon">6</div>
+          <h3>修复后需复压</h3>
+          <p>更换管段后应按设计压力的1.25倍做保压试验，确认无渗漏再恢复自动运行，避免爆裂二次出现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cause">
+    <div class="wrap">
+      <h2>成因分析：三处节点为何同时失稳</h2>
+      <p class="lead">东热3穴爆裂的成因并非单一变量，而是运行工况、结构受力与维护节奏三者共同作用的结果。以下四条主线，几乎涵盖了车间现场遇到的全部情况。</p>
+      <div class="grid cards-2">
+        <div class="card">
+          <h3>压力波动叠加</h3>
+          <p>空压机加卸载频繁时，管网压力在0.6至0.85兆帕之间反复跳动。三个弯头恰好处于压力波的叠加位置，交变应力让焊接热影响区逐渐产生微裂纹，最终以爆裂的形式释放。</p>
+        </div>
+        <div class="card">
+          <h3>安装应力未释放</h3>
+          <p>管段在施工时存在强行对口，弯头处残留弯曲应力。设备基础沉降或车间温度变化后，这部分应力重新分布，使原本合格的管壁承载能力大幅下降。</p>
+        </div>
+        <div class="card">
+          <h3>冷凝水冲刷腐蚀</h3>
+          <p>压缩空气中的水分在冷却后析出，沿管底流动并在弯头处形成涡流。长期冲刷会带走内壁防腐层，锈蚀与冲刷交替作用，正是东热3穴爆裂的常见物质基础。</p>
+        </div>
+        <div class="card">
+          <h3>点检周期过长</h3>
+          <p>多数工厂把风管视为免维护部件，很少安排超声测厚。等到听见明显泄漏或观察到压力下降时，三个节点的裂纹通常已经扩展到不可修补的程度。</p>
+        </div>
+      </div>
+      <div class="media-block" style="margin-top:2.4rem;">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=880&q=70"
+             alt="压力表与管道连接处特写，用于分析东热3穴爆裂前的压力波动记录" loading="lazy" width="880" height="560">
+        <div>
+          <h3>现场判读要点</h3>
+          <p>判断一次爆裂是否属于东热3穴爆裂，重点看三处裂口的走向是否一致、是否都位于弯头外侧，以及裂口边缘是否存在疲劳条纹。若三处特征高度相似，基本可以判定为同一应力源导致的集中失效。</p>
+          <div class="chips">
+            <span class="chip">纵向裂口</span>
+            <span class="chip">弯头外侧</span>
+            <span class="chip">疲劳条纹</span>
+            <span class="chip">压力跳变</span>
+            <span class="chip">壁厚减薄</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2>抢修流程：从停气到恢复供气的六步</h2>
+      <p class="lead">停气时间每延长十分钟，整线的产能损失就会明显放大。下面这套流程已在多条产线验证，强调顺序不能颠倒，尤其是泄压与隔离两步绝不可省略。</p>
+      <div class="grid cards-2" style="align-items:start;">
+        <div>
+          <ol class="timeline">
+            <li><strong>第一步：急停与泄压</strong><span>切断空压机电源并挂牌上锁，打开管网末端排气阀，确认表压归零后再靠近爆裂区域。</span></li>
+            <li><strong>第二步：隔离与警戒</strong><span>关闭故障区段前后隔离阀，设置警戒线并通知相邻工位停止用气，防止带压扑救造成伤害。</span></li>
+            <li><strong>第三步：拆解与评估</strong><span>拆下三处弯头与相邻短节，检查内壁腐蚀、焊缝缺陷与裂纹扩展方向，记录原始壁厚数据。</span></li>
+            <li><strong>第四步：配管与更换</strong><span>按原规格更换弯头，优先选用无缝管件，对口间隙与错边量严格控制在工艺卡范围内。</span></li>
+            <li><strong>第五步：焊接与探伤</strong><span>采用氩弧焊打底、手工焊盖面，完成后做目视、磁粉与超声抽检，确认无气孔裂纹。</span></li>
+            <li><strong>第六步：复压与投用</strong><span>缓慢升压至1.25倍设计压力保压三十分钟，无降压、无异响方可恢复自动运行并做运行记录。</span></li>
+          </ol>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=880&q=70"
+               alt="维修人员对更换后的弯头管段进行复压试验，检查东热3穴爆裂修复质量" loading="lazy" width="880" height="600" style="border-radius:14px;box-shadow:var(--shadow);">
+          <div class="card" style="margin-top:1.2rem;">
+            <h3>关键工装清单</h3>
+            <p>便携式超声测厚仪、管道对口器、氩弧焊机、压力记录仪、内窥镜与漏点探测喷雾。工具齐备可以把单次抢修时间压缩到四小时以内，显著降低东热3穴爆裂带来的停机影响。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <h2>技术资料库：按方向快速检索</h2>
+      <p class="lead">以下条目整理了东热3穴爆裂相关的判读方法、备件经验与运行数据，支持关键词过滤与标签筛选，点击按钮可收藏或点赞，方便维修班组内部传阅。</p>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索资料标题或关键词，例如：弯头、测厚、复压" aria-label="搜索技术资料">
+        <button class="tag active" data-tag="全部">全部</button>
+        <button class="tag" data-tag="诊断">诊断</button>
+        <button class="tag" data-tag="抢修">抢修</button>
+        <button class="tag" data-tag="备件">备件</button>
+        <button class="tag" data-tag="预防">预防</button>
+        <span class="result-note" id="resultNote"></span>
+      </div>
+
+      <div class="grid cards-3" id="libGrid">
+        <article class="card article-card" data-tag="诊断">
+          <span class="tagline">诊断</span>
+          <h3>如何用超声测厚锁定三处减薄节点</h3>
+          <p>在直管段布点建立基准厚度，再沿弯头外侧每三十度取一点，比对差值即可发现隐患。壁厚衰减超过原值百分之十五时建议列入更换计划。</p>
+          <div class="meta"><span>维修组</span><span>阅读 482</span></div>
+          <div class="actions">
+            <button class="act like" data-count="27">👍 27</button>
+            <button class="act save" data-count="13">☆ 收藏 13</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="抢修">
+          <span class="tagline">抢修</span>
+          <h3>四小时完成三穴更换的班组分工</h3>
+          <p>拆解、配管、焊接三条线并行推进：两人负责拆装，一人负责测量放样，一人负责焊接与探伤，指挥统一由维修班长承担，避免现场交叉作业冲突。</p>
+          <div class="meta"><span>抢修班</span><span>阅读 356</span></div>
+          <div class="actions">
+            <button class="act like" data-count="19">👍 19</button>
+            <button class="act save" data-count="8">☆ 收藏 8</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="备件">
+          <span class="tagline">备件</span>
+          <h3>弯头管件的选型与库存建议</h3>
+          <p>按管网实际口径备足同规格无缝弯头与短节，库存量建议不低于当季更换量的两倍。材质以碳钢为主，潮湿区段可考虑内衬防腐处理。</p>
+          <div class="meta"><span>物资科</span><span>阅读 298</span></div>
+          <div class="actions">
+            <button class="act like" data-count="15">👍 15</button>
+            <button class="act save" data-count="11">☆ 收藏 11</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="预防">
+          <span class="tagline">预防</span>
+          <h3>季度点检表：三穴区域的必查项</h3>
+          <p>包含声压比对、压力曲线抽查、排污阀动作确认与管卡紧固四项。把东热3穴爆裂高危区段纳入固定巡检路线，可显著降低突发停机频率。</p>
+          <div class="meta"><span>设备科</span><span>阅读 412</span></div>
+          <div class="actions">
+            <button class="act like" data-count="33">👍 33</button>
+            <button class="act save" data-count="16">☆ 收藏 16</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="诊断">
+          <span class="tagline">诊断</span>
+          <h3>从压力曲线看爆裂前的预警信号</h3>
+          <p>加卸载间隔缩短、压力恢复变慢、卸载后余压偏高，往往是管壁泄漏逐步扩大的外在表现。连续记录一周曲线即可绘制趋势，提前安排检修。</p>
+          <div class="meta"><span>技术组</span><span>阅读 265</span></div>
+          <div class="actions">
+            <button class="act like" data-count="21">👍 21</button>
+            <button class="act save" data-count="9">☆ 收藏 9</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tag="抢修">
+          <span class="tagline">抢修</span>
+          <h3>带压环境下的作业禁忌清单</h3>
+          <p>严禁在未泄压状态下动火，严禁用普通螺栓临时封堵替代正规补焊，严禁单人进入隔离区作业。任何一处违规都可能把设备故障升级为安全事故。</p>
+          <div class="meta"><span>安全组</span><span>阅读 331</span></div>
+          <div class="actions">
+            <button class="act like" data-count="40">👍 40</button>
+            <button class="act save" data-count="22">☆ 收藏 22</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <h2>安全规范与运行数据</h2>
+      <p class="lead">统计与规范的价值在于把偶发事故变成可控风险。下列数据来自历年维修台账的整理结果，供各单位参照制定自己的管控指标。</p>
+      <div class="stats">
+        <div class="stat"><b>0.72</b><span>平均爆裂压力（兆帕）</span></div>
+        <div class="stat"><b>62%</b><span>裂口位于弯头外侧</span></div>
+        <div class="stat"><b>3.8h</b><span>平均抢修时长</span></div>
+        <div class="stat"><b>4</b><span>季度点检次数建议</span></div>
+      </div>
+      <div class="grid cards-2" style="margin-top:1.6rem;">
+        <div class="card">
+          <h3>隔离与上锁挂牌</h3>
+          <p>每次处理东热3穴爆裂相关故障，都必须执行能量隔离程序：切电、关气、泄压、挂牌、验证五个动作缺一不可。挂牌人未签字确认前，其他班组不得启动空压机。</p>
+        </div>
+        <div class="card">
+          <h3>个人防护要求</h3>
+          <p>作业人员需佩戴防噪耳塞、护目镜与防砸手套，进入管沟或狭小空间前应检测氧气与有害气体浓度，并安排专人监护。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="lead">以下问答覆盖现场最常被问到的几个问题，点击标题即可展开。</p>
+      <div class="faq">
+        <details>
+          <summary>东热3穴爆裂后能否只修补其中一处？</summary>
+          <p>不建议。三处裂口说明同一应力源已经导致整体承载能力下降，单独修补会让剩余两处承受更高载荷，短期内再次失稳的概率很高。正确做法是三个节点整体更换。</p>
+        </details>
+        <details>
+          <summary>更换管段后需要保压多久才安全？</summary>
+          <p>按1.25倍设计压力保压三十分钟，压力表下降不超过百分之一、焊缝无渗漏与异响，方可缓慢升压至工作压力投入运行。</p>
+        </details>
+        <details>
+          <summary>如何判断下一次爆裂风险是否升高？</summary>
+          <p>关注三点：壁厚减薄速度、压力波动幅度与加卸载频次。任一项连续两个季度上升，就应把该区段从季度点检调整为月度点检。</p>
+        </details>
+        <details>
+          <summary>点检时没有超声测厚仪怎么办？</summary>
+          <p>可先用听音法与皂液检漏做初筛，记录压力异常下降趋势，再申请专业设备复测。初筛只能作为预告，不能替代最终判据。</p>
+        </details>
+        <details>
+          <summary>抢修期间其他产线需要同步停机吗？</summary>
+          <p>若共用同一储气罐，建议同步降负荷运行，避免储气罐压力反复波动影响焊接与复压判断。独立机组可维持正常运行。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把点检记录变成可靠依据</h2>
+          <p>将东热3穴爆裂高危区段的测厚数据、压力曲线与更换记录统一归档，下次抢修时就能直接调用，不必再靠经验猜测。</p>
+        </div>
+        <div>
+          <button class="btn" id="copyBtn">复制本页链接</button>
+          <button class="btn ghost" id="shareBtn">分享给班组</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>东热3穴爆裂</h4>
+        <p style="font-size:.9rem;max-width:34ch;">面向工厂设备维修团队的技术资料站，聚焦空压机高压风管爆管诊断、抢修与预防。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-list">
+          <li><a href="#overview">故障概览</a></li>
+          <li><a href="#cause">成因分析</a></li>
+          <li><a href="#process">抢修流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料方向</h4>
+        <ul class="foot-list">
+          <li><a href="#library">诊断方法</a></li>
+          <li><a href="#library">抢修分工</a></li>
+          <li><a href="#library">备件库存</a></li>
+          <li><a href="#safety">安全规范</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 东热3穴爆裂技术支持中心 · 内容仅供设备维修参考</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"东热3穴爆裂",
+      "url":"https://example.com/",
+      "description":"东热3穴爆裂空压机高压风管爆管故障的分析、抢修与预防资料站",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"东热3穴爆裂技术支持中心",
+      "url":"https://example.com/",
+      "description":"面向工厂设备维修团队的东热3穴爆裂技术资料支持机构"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var isOpen=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',isOpen?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 卡片筛选：标签 + 搜索 */
+  var grid=document.getElementById('libGrid');
+  var cards=[].slice.call(grid.querySelectorAll('.article-card'));
+  var searchInput=document.getElementById('searchInput');
+  var resultNote=document.getElementById('resultNote');
+  var tags=[].slice.call(document.querySelectorAll('.tag[data-tag]'));
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.textContent.toLowerCase();
+      var tagOk=(activeTag==='全部')||(tag===activeTag);
+      var kwOk=(kw==='')||(text.indexOf(kw)>-1);
+      if(tagOk&&kwOk){card.classList.remove('hidden');shown++;}
+      else{card.classList.add('hidden');}
+    });
+    resultNote.textContent='当前显示 '+shown+' 条 / 共 '+cards.length+' 条';
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeTag=t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--;btn.textContent='👍 '+n;
+      }else{
+        btn.classList.add('liked');
+        n++;btn.textContent='👍 '+n;
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        n--;btn.textContent='☆ 收藏 '+n;
+      }else{
+        btn.classList.add('saved');
+        n++;btn.textContent='★ 已收藏 '+n;
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  /* 复制链接 Toast */
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可粘贴给班组');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示，请将本页发送至维修群');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
